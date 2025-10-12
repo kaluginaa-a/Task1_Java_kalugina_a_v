@@ -1,0 +1,7 @@
+NOTE: This project includes Gradle Wrapper 8.9 configuration (scripts + properties).
+If IntelliJ shows 'gradle-wrapper.jar missing', just do:
+- Gradle tool window → (three dots) → 'Reload All Gradle Projects', OR
+- File → Settings → Build Tools → Gradle → set 'Gradle version' to 8.9 and reload.
+IntelliJ will download the wrapper JAR automatically.
+
+Alternatively, run: 'gradle wrapper --gradle-version 8.9' if Gradle CLI is installed.

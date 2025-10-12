@@ -1,0 +1,182 @@
+{
+  "width": 20,
+  "height": 10,
+  "units": [
+    {
+      "name": "РџРµС…РѕС‚Р° A",
+      "hp": 40,
+      "speed": 2,
+      "range": 8,
+      "damage": 15,
+      "alive": true,
+      "footprint": [],
+      "id": "6c3bfaf1-da55-425a-bb34-00c0952fffaf",
+      "topLeft": {
+        "x": 4,
+        "y": 3
+      },
+      "size": {
+        "w": 1,
+        "h": 1
+      }
+    },
+    {
+      "name": "РџРµС…РѕС‚Р° B",
+      "hp": 40,
+      "speed": 1,
+      "range": 6,
+      "damage": 10,
+      "alive": true,
+      "footprint": [],
+      "id": "c07fa92e-2b7c-495b-8e97-a2ebfd0aedc2",
+      "topLeft": {
+        "x": 12,
+        "y": 2
+      },
+      "size": {
+        "w": 1,
+        "h": 1
+      }
+    },
+    {
+      "name": "РЎРѕР»РґР°С‚",
+      "hp": 30,
+      "speed": 2,
+      "range": 6,
+      "damage": 8,
+      "alive": true,
+      "footprint": [],
+      "id": "3104d2e2-c322-4d79-8e7a-66ebeeba53ef",
+      "topLeft": {
+        "x": 1,
+        "y": 1
+      },
+      "size": {
+        "w": 1,
+        "h": 1
+      }
+    },
+    {
+      "name": "РўР°РЅРє",
+      "hp": 80,
+      "speed": 1,
+      "range": 7,
+      "damage": 20,
+      "alive": true,
+      "footprint": [],
+      "id": "1dcb6829-0e5f-42e1-ab86-6ea62781b4e4",
+      "topLeft": {
+        "x": 3,
+        "y": 4
+      },
+      "size": {
+        "w": 2,
+        "h": 2
+      }
+    },
+    {
+      "name": "Р“-СЋРЅРёС‚",
+      "hp": 50,
+      "speed": 1,
+      "range": 6,
+      "damage": 12,
+      "alive": true,
+      "footprint": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 2
+        }
+      ],
+      "id": "a35cf437-60d8-44d7-8d2c-b4f13342ee8e",
+      "topLeft": {
+        "x": 13,
+        "y": 5
+      },
+      "size": {
+        "w": 3,
+        "h": 3
+      }
+    },
+    {
+      "name": "РЎС‚СЂРµР»РѕРє",
+      "hp": 50,
+      "speed": 1,
+      "range": 12,
+      "damage": 20,
+      "alive": true,
+      "footprint": [],
+      "id": "a0300d83-2a44-44ec-abc1-76659eaae0c9",
+      "topLeft": {
+        "x": 2,
+        "y": 1
+      },
+      "size": {
+        "w": 1,
+        "h": 1
+      }
+    }
+  ],
+  "objects": [
+    {
+      "type": "РЎС‚РµРЅР°",
+      "destructible": false,
+      "hp": 0,
+      "footprint": [],
+      "id": "7b53c4b6-ad09-4c55-88af-2338e5c301db",
+      "topLeft": {
+        "x": 6,
+        "y": 3
+      },
+      "size": {
+        "w": 3,
+        "h": 1
+      }
+    },
+    {
+      "type": "РЇС‰РёРє",
+      "destructible": true,
+      "hp": 30,
+      "footprint": [],
+      "id": "3a5f109b-ec09-420f-93e8-85ccac2b0c5c",
+      "topLeft": {
+        "x": 10,
+        "y": 5
+      },
+      "size": {
+        "w": 1,
+        "h": 1
+      }
+    },
+    {
+      "type": "РћРєРѕРї",
+      "destructible": false,
+      "hp": 0,
+      "footprint": [],
+      "id": "760273a7-0918-4d2a-a71d-f645f75c2a5c",
+      "topLeft": {
+        "x": 0,
+        "y": 7
+      },
+      "size": {
+        "w": 1,
+        "h": 3
+      }
+    }
+  ]
+}

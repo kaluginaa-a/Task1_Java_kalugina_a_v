@@ -15,7 +15,6 @@ public class ConsoleUI {
 
     public void demo() {
         try {
-            /* DEMO BODY START */
         System.out.println("== Поле боя ==");
         System.out.printf("Поле: %dx%d%n", api.getWidth(), api.getHeight());
 

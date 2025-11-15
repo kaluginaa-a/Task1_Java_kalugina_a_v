@@ -1,0 +1,7 @@
+
+battlefield_state.json
+*.db
+
+/build/
+
+/.gradle/

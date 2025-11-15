@@ -10,6 +10,7 @@ repositories { mavenCentral() }
 
 dependencies {
     implementation 'com.google.code.gson:gson:2.11.0'
+    implementation 'org.xerial:sqlite-jdbc:3.45.2.0'
     testImplementation platform('org.junit:junit-bom:5.10.0')
     testImplementation 'org.junit.jupiter:junit-jupiter'
 }
@@ -28,4 +29,8 @@ targetCompatibility = '21'
 
 application {
     mainClass = 'ru.vsu.cs.kalugina_a_v.BattlefieldApp'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
 }

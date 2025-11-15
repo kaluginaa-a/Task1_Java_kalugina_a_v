@@ -1,21 +1,17 @@
-
 package ru.vsu.cs.kalugina_a_v;
 
-import ru.vsu.cs.kalugina_a_v.ui.ConsoleUI;
-import ru.vsu.cs.kalugina_a_v.data.JsonFileRepository;
+import ru.vsu.cs.kalugina_a_v.data.JdbcBattlefieldRepository;
 import ru.vsu.cs.kalugina_a_v.service.BattlefieldService;
+import ru.vsu.cs.kalugina_a_v.ui.ConsoleUI;
 
-import java.nio.file.Files;
-import java.nio.file.Path;
+import java.io.File;
 
 public class BattlefieldApp {
-    public static void main(String[] args) throws Exception {
+    public static void main(String[] args) {
         try {
-            Path save = Path.of("battlefield_state.json");
-            try { Files.deleteIfExists(save); } catch (Exception ignore) {}
-
-            var repo = new JsonFileRepository(save);
+            var repo    = new JdbcBattlefieldRepository();
             var service = new BattlefieldService(repo, 20, 10);
+            //repo.reset(20, 10);
             new ConsoleUI(service).demo();
         } catch (Exception e) {
             e.printStackTrace(System.out);

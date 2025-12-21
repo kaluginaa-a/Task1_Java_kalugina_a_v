@@ -7,4 +7,5 @@ public class BattlefieldState {
     public int width; public int height;
     public List<Unit> units = new ArrayList<>();
     public List<StaticObject> objects = new ArrayList<>();
+
 }

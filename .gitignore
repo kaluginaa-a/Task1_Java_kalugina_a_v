@@ -5,3 +5,8 @@ battlefield_state.json
 /build/
 
 /.gradle/
+
+.idea/
+*.iml
+out/
+

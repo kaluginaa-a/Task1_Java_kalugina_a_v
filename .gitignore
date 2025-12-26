@@ -1,6 +1,12 @@
-﻿.idea/
+
+battlefield_state.json
+*.db
+
+/build/
+
+/.gradle/
+
+.idea/
 *.iml
-.gradle/
-build/
 out/
-*.json
+
